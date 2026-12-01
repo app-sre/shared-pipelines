@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1795198179@sha256:08d4c70f1baf6537a0728656cf7942d561e74a35916509d205b6519861266352 as base
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796072640@sha256:6b3eee1cd23c2a045648e963546a733110a5d53f190bce03157eff172d633892 as base
 COPY LICENSE /licenses/LICENSE
 USER 1001
 
