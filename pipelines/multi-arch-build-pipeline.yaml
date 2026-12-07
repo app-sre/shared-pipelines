@@ -373,6 +373,30 @@ spec:
       operator: in
       values:
       - "false"
+    # Evaluates Critical/Important RHSAs reported by roxctl-scan (ACS_RHSAS result)
+    # against the Red Hat security data API. Grace periods: Critical 30d, Important 90d
+    # after RHSA release. Emits SUCCESS / WARNING / FAILURE via TEST_OUTPUT.
+    # https://github.com/konflux-ci/build-definitions/tree/main/external-task/fixed-rhsa-check/0.1
+  - name: fixed-rhsa-check
+    params:
+    - name: rhsas-found
+      value: $(tasks.roxctl-scan.results.ACS_RHSAS)
+    runAfter:
+    - roxctl-scan
+    taskRef:
+      params:
+      - name: name
+        value: fixed-rhsa-check
+      - name: bundle
+        value: quay.io/konflux-ci/tekton-catalog/task-fixed-rhsa-check:0.1@sha256:aa8b27c3e9c324efa5473f6f302d0589a596d48ce7a1df4be3378a881e8d9ac0
+      - name: kind
+        value: task
+      resolver: bundles
+    when:
+    - input: $(params.skip-checks)
+      operator: in
+      values:
+      - "false"
   - name: ecosystem-cert-preflight-checks
     params:
     - name: image-url
@@ -853,6 +877,7 @@ spec:
     - clamav-scan
     - push-dockerfile
     - roxctl-scan
+    - fixed-rhsa-check
     - rpms-signature-scan
     - run-custom-script-in-ephemeral-namespace
     - ecosystem-cert-preflight-checks
