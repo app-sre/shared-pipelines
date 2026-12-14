@@ -112,6 +112,7 @@
       "matchDepNames": ["https://github.com/app-sre/shared-pipelines"],
       "excludeRepositories": [
         "app-sre/acs-cve-prom-exporter",
+        "app-sre/alert-translator",
         "app-sre/aus-cli",
         "app-sre/automata",
         "app-sre/automated-actions",
@@ -143,6 +144,9 @@
         "app-sre/glitchtip",
         "app-sre/glitchtip-jira-bridge",
         "app-sre/go-qontract-reconcile",
+        "app-sre/nginx-gate",
+        "app-sre/nginx-redirector",
+        "app-sre/postgres-diag-queries",
         "app-sre/prometheus-exporter-acceptance-tests",
         "app-sre/python-project-template",
         "app-sre/qenerate",
@@ -157,6 +161,8 @@
         "app-sre/sretoolbox",
         "app-sre/terraform-repo-executor",
         "app-sre/unleash",
+        "app-sre/vault-exporter",
+        "app-sre/vault-manager",
         "app-sre/visual-qontract"
       ],
       "enabled": false
@@ -166,6 +172,7 @@
       "matchDepNames": ["https://github.com/app-sre/shared-pipelines"],
       "matchRepositories": [
         "app-sre/acs-cve-prom-exporter",
+        "app-sre/alert-translator",
         "app-sre/aus-cli",
         "app-sre/automata",
         "app-sre/automated-actions",
@@ -197,6 +204,9 @@
         "app-sre/glitchtip",
         "app-sre/glitchtip-jira-bridge",
         "app-sre/go-qontract-reconcile",
+        "app-sre/nginx-gate",
+        "app-sre/nginx-redirector",
+        "app-sre/postgres-diag-queries",
         "app-sre/prometheus-exporter-acceptance-tests",
         "app-sre/python-project-template",
         "app-sre/qenerate",
@@ -211,6 +221,8 @@
         "app-sre/sretoolbox",
         "app-sre/terraform-repo-executor",
         "app-sre/unleash",
+        "app-sre/vault-exporter",
+        "app-sre/vault-manager",
         "app-sre/visual-qontract"
       ],
       "pinDigests": true,
