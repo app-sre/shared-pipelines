@@ -81,6 +81,11 @@
       "automerge": true
     },
     {
+      "description": "Freeze uv updates until mintmaker ships a newer uv (APPSRE-15996)",
+      "matchPackageNames": ["ghcr.io/astral-sh/uv"],
+      "enabled": false
+    },
+    {
       "description": "Automerge updates to Ubi images",
       "matchPackageNames": [
         "registry.access.redhat.com/ubi*{/,}**"
